@@ -84,7 +84,7 @@ function App() {
   const [error, setError] = useState('');
 
   useEffect(() => {
-    fetch('http://localhost:3000/api/productos')
+    fetch('https://detailing-gold.onrender.com/api/productos')
       .then((respuesta) => {
         if (!respuesta.ok) {
           throw new Error('No se pudieron cargar los productos');
